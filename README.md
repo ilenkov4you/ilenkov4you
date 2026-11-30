@@ -11,5 +11,7 @@ Here I keep the sites and tools I build with Claude Code:
 
 - [ilenkov.com](https://ilenkov.com) — my personal site ([source](https://github.com/ilenkov4you/ilenkov4you.github.io)).
 - [fabrikaknig.com](https://fabrikaknig.com) — site of «Фабрика книг», my Russian-language podcast about people who make books ([source](https://github.com/ilenkov4you/fabrikaknig)).
+- [claude-code-multisession-kit](https://github.com/ilenkov4you/claude-code-multisession-kit) — scripts, hooks and skills for running many Claude Code sessions in one project folder.
+- [claude-podcast-editor](https://github.com/ilenkov4you/claude-podcast-editor) — Claude Code skills and agent that edit a podcast episode recorded in Zoom: transcript, cuts, mp3, video, vertical clips.
 
 [LinkedIn](https://www.linkedin.com/in/dmitriiilenkov/) · [ilenkov.com](https://ilenkov.com)
